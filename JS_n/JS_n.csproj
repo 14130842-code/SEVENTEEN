@@ -1,0 +1,15 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Content Include="C:\動態網頁\Index.cshtml" Link="Index.cshtml" />
+    <Content Include="C:\動態網頁\Songs.cshtml" Link="Songs.cshtml" />
+    <Content Include="C:\動態網頁\_Layout.cshtml" Link="_Layout.cshtml" />
+  </ItemGroup>
+
+</Project>

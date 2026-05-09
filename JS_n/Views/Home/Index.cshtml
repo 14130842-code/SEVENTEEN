@@ -1,0 +1,320 @@
+﻿<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="utf-8">
+    <title>SEVENTEEN 成員介紹</title>
+
+    <style>
+
+            body {
+                text-align: center;
+                font-family: "微軟正黑體";
+                background-color: #ffe4ec;
+            }
+
+            h1 {
+                color: #ff4f81;
+            }
+
+            select {
+                width: 220px;
+                height: 40px;
+                font-size: 18px;
+                border-radius: 10px;
+            }
+
+            img {
+                width: 320px;
+                height: 420px;
+                object-fit: cover;
+                border-radius: 20px;
+                margin-top: 20px;
+                cursor: pointer;
+                transition: 0.3s;
+            }
+
+                img:hover {
+                    transform: scale(1.03);
+                }
+
+            #info {
+                margin-top: 20px;
+                font-size: 22px;
+                line-height: 40px;
+            }
+
+    </style>
+
+    <script>
+
+            function changeMember(){
+
+                var member =
+                document.getElementById("member").value;
+
+                switch(member){
+
+                    case "Seventeen":
+                    document.images["A"].src="images/seventeen.jpg";
+                    break;
+
+                    case "s.coups":
+                    document.images["A"].src="images/s.coups.jpg";
+                    break;
+
+                    case "jeonghan":
+                    document.images["A"].src="images/jeonghan.jpg";
+                    break;
+
+                    case "joshua":
+                    document.images["A"].src="images/joshua.jpg";
+                    break;
+
+                    case "jun":
+                    document.images["A"].src="images/jun.jpg";
+                    break;
+
+                    case "hoshi":
+                    document.images["A"].src="images/hoshi.jpg";
+                    break;
+
+                    case "wonwoo":
+                    document.images["A"].src="images/wonwoo.jpg";
+                    break;
+
+                    case "woozi":
+                    document.images["A"].src="images/woozi.jpg";
+                    break;
+
+                    case "dk":
+                    document.images["A"].src="images/dk.jpg";
+                    break;
+
+                    case "mingyu":
+                    document.images["A"].src="images/mingyu.jpg";
+                    break;
+
+                    case "the8":
+                    document.images["A"].src="images/the8.jpg";
+                    break;
+
+                    case "seungkwan":
+                    document.images["A"].src="images/seungkwan.jpg";
+                    break;
+
+                    case "vernon":
+                    document.images["A"].src="images/vernon.jpg";
+                    break;
+
+                    case "dino":
+                    document.images["A"].src="images/dino.jpg";
+                    break;
+                }
+            }
+
+            function showInfo(){
+
+                var member =
+                document.getElementById("member").value;
+
+                switch(member){
+
+                     case "Seventeen":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "SEVENTEEN 是韓國 PLEDIS Entertainment推出的13人男子團體，於2015年5月26日出道。<br>" +
+
+                    "團名意思： 3位成員 + 3個分隊 + 1個團體 = 17<br>" +
+
+                    "分成：HipHop Team、Vocal Team、Performance Team。<br>" +
+
+			        "代表色是 Rose Quartz 與 Serenity，粉絲名為 CARAT 💎;<br>";
+                    break;
+
+                    case "s.coups":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：에스쿱스<br>" +
+                    "中文名字：崔勝哲<br>" +
+                    "生日：1995/08/08<br>" +
+                    "小隊：HipHop Team<br>" +
+                    "Miniteen：CHITCHERRY";
+                    break;
+
+                    case "jeonghan":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：정한<br>" +
+                    "中文名字：尹淨漢<br>" +
+                    "生日：1995/10/04<br>" +
+                    "小隊：Vocal Team<br>" +
+                    "Miniteen：JJONGTORAM";
+                    break;
+
+                    case "joshua":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：조슈아<br>" +
+                    "中文名字：洪知秀<br>" +
+                    "生日：1995/12/30<br>" +
+                    "小隊：Vocal Team<br>" +
+                    "Miniteen：SHUASUM";
+                    break;
+
+                    case "jun":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：준<br>" +
+                    "中文名字：文俊輝<br>" +
+                    "生日：1996/06/10<br>" +
+                    "小隊：Performance Team<br>" +
+                    "Miniteen：O.C.L";
+                    break;
+
+                    case "hoshi":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：호시<br>" +
+                    "中文名字：權順榮<br>" +
+                    "生日：1996/06/15<br>" +
+                    "小隊：Performance Team<br>" +
+                    "Miniteen：TAMTAM";
+                    break;
+
+                    case "wonwoo":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：원우<br>" +
+                    "中文名字：全圓佑<br>" +
+                    "生日：1996/07/17<br>" +
+                    "小隊：HipHop Team<br>" +
+                    "Miniteen：FOXDUNGEE";
+                    break;
+
+                    case "woozi":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：우지<br>" +
+                    "中文名字：李知勳<br>" +
+                    "生日：1996/11/22<br>" +
+                    "小隊：Vocal Team<br>" +
+                    "Miniteen：PPYOPULI";
+                    break;
+
+                    case "the8":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：디에잇<br>" +
+                    "中文名字：徐明浩<br>" +
+                    "生日：1997/11/07<br>" +
+                    "小隊：Performance Team<br>" +
+                    "Miniteen：THEpalee";
+                    break;
+
+                   case "mingyu":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：민규<br>" +
+                    "中文名字：金珉奎<br>" +
+                    "生日：1997/04/06<br>" +
+                    "小隊：HipHop Team<br>" +
+                    "Miniteen：KIMJA";
+                    break;
+
+                    case "dk":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：도겸<br>" +
+                    "中文名字：李碩珉<br>" +
+                    "生日：1997/02/18<br>" +
+                    "小隊：Vocal Team<br>" +
+                    "Miniteen：DOA";
+                    break;
+
+                    case "seungkwan":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：승관<br>" +
+                    "中文名字：夫勝寛<br>" +
+                    "生日：1998/01/16<br>" +
+                    "小隊：Vocal Team<br>" +
+                    "Miniteen：BBOOGYULI";
+                    break;
+
+                    case "vernon":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：버논<br>" +
+                    "中文名字：崔韓率<br>" +
+                    "生日：1998/02/18<br>" +
+                    "小隊：HipHop Team<br>" +
+                    "Miniteen：NONVER";
+                    break;
+
+                    case "dino":
+                    document.getElementById("info").innerHTML=
+                    "<span style='color:#6ec6ff'>" +
+                    "韓文名字：디노<br>" +
+                    "中文名字：李燦<br>" +
+                    "生日：1999/02/11<br>" +
+                    "小隊：Performance Team<br>" +
+                    "Miniteen：CHANDALEE";
+                    break;
+                }
+            }
+
+    </script>
+
+</head>
+
+<body>
+
+    <h1>SEVENTEEN 成員介紹</h1>
+
+    <select id="member" onchange="changeMember()">
+
+        <option value="Seventeen">SEVENTEEN</option>
+
+        <option value="s.coups">S.Coups</option>
+
+        <option value="jeonghan">Jeonghan</option>
+
+        <option value="joshua">Joshua</option>
+
+        <option value="jun">Jun</option>
+
+        <option value="hoshi">Hoshi</option>
+
+        <option value="wonwoo">Wonwoo</option>
+
+        <option value="woozi">Woozi</option>
+
+        <option value="dk">DK</option>
+
+        <option value="mingyu">Mingyu</option>
+
+        <option value="the8">The8</option>
+
+        <option value="seungkwan">Seungkwan</option>
+
+        <option value="vernon">Vernon</option>
+
+        <option value="dino">Dino</option>
+
+    </select>
+
+    <br>
+    <br>
+
+    <img name="A"
+         src="images/SEVENTEEN.jpg"
+         onclick="showInfo()">
+
+    <div id="info">
+
+        點照片查看成員資料
+
+    </div>
+
+</body>
+</html>
